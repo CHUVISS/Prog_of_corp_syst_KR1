@@ -1,0 +1,14 @@
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/bin/Debug/net9.0/Calendar
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/bin/Debug/net9.0/Calendar.deps.json
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/bin/Debug/net9.0/Calendar.runtimeconfig.json
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/bin/Debug/net9.0/Calendar.dll
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/bin/Debug/net9.0/Calendar.pdb
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/obj/Debug/net9.0/Calendar.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/obj/Debug/net9.0/Calendar.AssemblyInfoInputs.cache
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/obj/Debug/net9.0/Calendar.AssemblyInfo.cs
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/obj/Debug/net9.0/Calendar.csproj.CoreCompileInputs.cache
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/obj/Debug/net9.0/Calendar.dll
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/obj/Debug/net9.0/refint/Calendar.dll
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/obj/Debug/net9.0/Calendar.pdb
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/obj/Debug/net9.0/Calendar.genruntimeconfig.cache
+/Users/aleksandrchuvilov/Desktop/New chapter/KR1/Calendar/obj/Debug/net9.0/ref/Calendar.dll
